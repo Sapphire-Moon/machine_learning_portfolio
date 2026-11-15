@@ -1,0 +1,5 @@
+﻿pandas        # Reads and works with tables of data.
+numpy         # Fast maths on numbers; pandas and scikit-learn use it underneath.
+scikit-learn  # Machine learning: models, data splitting and scoring.
+matplotlib    # Draws charts and saves them as images.
+joblib        # Saves a trained model to a file and loads it back.

@@ -1,0 +1,14 @@
+﻿# Files Git should not upload.
+# The virtual environment: big, and anyone can rebuild it from requirements.txt.
+.venv/
+# Python's temporary compiled files.
+__pycache__/
+*.pyc
+# Jupyter's autosave copies.
+.ipynb_checkpoints/
+# Temporary files from the Gradio web page (Stage 6).
+.gradio/
+# The dataset: anyone can download it with the command in the README.
+data/
+# Trained models: anyone can rebuild them by running the training script.
+models/
