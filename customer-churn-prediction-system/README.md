@@ -1,16 +1,16 @@
 ﻿# Customer Churn Prediction System
 
-Predicts which telecom customers are likely to leave, and explains **why** for each customer.
+Predicts which telecom customers are likely to leave and explains **why** for each customer.
 
-**Live demo:** LIVE_DEMO_URL
-(Free hosting: the first visit after a quiet spell can take about a minute to wake up.)
+**Live demo:** LIVE_DEMO_URL: https://customer-churn-predictor-p3wa.onrender.com
+(Due to free hosting, the first visit after a quiet spell can take about a minute to wake up.)
 
 ![Churn rate by contract type](reports/figures/churn_by_contract.png)
 
 ## What it does
 
-- Takes 19 details about a customer (contract, tenure, monthly bill, services and so on)
-- Gives a **risk score** from 0 to 1 and a label: Low, Medium or High
+- Takes 19 details about a customer (contract, tenure, monthly bill, services, and so on)
+- Gives a **risk score** from 0 to 1 and a label: Low, Medium, or High
 - Lists the **main reasons** behind the score, using SHAP
 - Works as a **web page** (Gradio) and as a **web API** (FastAPI)
 
