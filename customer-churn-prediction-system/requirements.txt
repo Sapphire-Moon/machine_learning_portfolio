@@ -3,3 +3,9 @@ numpy         # Fast maths on numbers; pandas and scikit-learn use it underneath
 scikit-learn  # Machine learning: models, data splitting and scoring.
 matplotlib    # Draws charts and saves them as images.
 joblib        # Saves a trained model to a file and loads it back.
+shap          # Explains why the model made each prediction (Stage 4).
+fastapi       # Builds the web API (Stage 5).
+uvicorn       # Runs the FastAPI server (Stage 5).
+gradio        # Builds the web page (Stage 6).
+pytest        # Runs the automatic tests (Stage 7).
+httpx         # Lets the tests send fake requests to the API (Stage 7).
